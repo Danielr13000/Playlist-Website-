@@ -1,0 +1,11 @@
+ 
+ .grid-container{
+ display: grid;
+  grid-template-columns: auto auto auto;
+ }
+ .card{
+    padding:1em;
+    border: 1px solid black;
+ } 
+
+ 
