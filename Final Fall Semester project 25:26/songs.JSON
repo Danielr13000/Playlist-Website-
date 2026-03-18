@@ -1,44 +1,57 @@
 [
     {
         "title":"PUNK ROCKY",
+        "img":"A$AP.png",
         "artist":"A$AP Rocky"
+        
     },
      {
         "title":"My Favorite Color is Red",
+        "img":"Che.webp",
         "artist":"Che"
     },
      {
-        "title":"1991",
-        "artist":"Crystal Castles"
+        "title":"the ride-",
+        "img":"Yachty.jpg",
+        "artist":"lil Yachty"
     },
      {
-        "title":"Tunnel Vision",
-        "artist":"Kodak Black"
+        "title":"FIGURE ME OUT",
+        "img":"SoFaygo.jpeg",
+        "artist":"SoFaygo"
     },
      {
         "title":"Drakon !",
+        "img":"HXG.jpeg",
         "artist":"HXG"
     },
     {
         "title":"love hate",
+        "img":"xavier.jpg",
         "artist":"xaviersobased"
     },
     {
         "title":"Gemstone",
+        "img":"Don Toliver.jpeg",
         "artist":"Don Toliver"
     },
     {
         "title":"In This Darkness",
+        "img":"CLARA LA SAN.jpg",
         "artist":"Clara La San"
     },
     {
         "title":"Larger Than Life",
+        "img":"denzel curry.jpeg",
         "artist":"Denzel Curry"
     },
     {
-        "title":"ghost",
-        "artist":"emblem"
+        "title":"biggest problem",
+        "img":"Lone.jpeg",
+        "artist":"Destroy Lonely"
     }
+   
+    
 
 
 

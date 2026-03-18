@@ -39,8 +39,8 @@ function makeCards() {
     card.classList.add("card");
 
     let textData =
-      "<div class='game-title'>" + song.title + "</div>" +
-      "<div>Artist: " + song.artist + "</div>";
+      "<div class='game-title'>" + song.title + "</div><img src='" + song.img + "' class='song-img'><div>Artist: " + song.artist + "</div>";
+   
 
     card.innerHTML = textData;
     grid.appendChild(card);
